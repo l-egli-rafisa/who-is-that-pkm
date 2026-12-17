@@ -1,0 +1,251 @@
+{
+    "override": [
+        {
+            "pokemon_id": 132,
+            "sprites": [
+                "/custom/images/ditto/1.png",
+                "/custom/images/ditto/2.png",
+                "/custom/images/ditto/3.png",
+                "/custom/images/ditto/4.png",
+                "/custom/images/ditto/5.png"
+            ]
+        },
+        {
+            "pokemon_id": 377,
+            "sprites": "/custom/images/regirock.png"
+        },
+        {
+            "pokemon_id": 13,
+            "sprites": "/custom/images/chunky-weedle.png",
+            "display_names": [
+                {
+                    "name": "Chunky Weedle",
+                    "language": { "name": "en" }
+                },
+                {
+                    "name": "Fettes Hornliu",
+                    "language": { "name": "de" }
+                }
+            ]
+        },
+        {
+            "pokemon_id": 100,
+            "sprites": "/custom/images/five-voltorbs.png",
+            "display_names": [
+                {
+                    "name": "5 Voltorbs",
+                    "language": { "name": "en" }
+                },
+                {
+                    "name": "5 Voltobals",
+                    "language": { "name": "de" }
+                }
+            ]
+        },
+        {
+            "pokemon_id": 582,
+            "sprites": "/custom/images/melting-vanillite.png",
+            "display_names": [
+                {
+                    "name": "Melting Vanillite",
+                    "language": { "name": "en" }
+                },
+                {
+                    "name": "Schmelzendes Vanillite",
+                    "language": { "name": "de" }
+                }
+            ]
+        }
+    ],
+    
+    "custom": [
+        {
+            "name": "missingno",
+
+            "display_names": "MissingNo.",
+
+            "sprites": [
+                "/custom/images/missingno/normal.png",
+                "/custom/images/missingno/normal.png",
+                "/custom/images/missingno/normal.png",
+                "/custom/images/missingno/normal.png",
+                "/custom/images/missingno/normal.png",
+                "/custom/images/missingno/normal.png",
+                "/custom/images/missingno/ghost.png",
+                "/custom/images/missingno/aerodactyl.png",
+                "/custom/images/missingno/kabutops.png"
+            ],
+
+            "types": [
+                {
+                    "key": "bird",
+                    "display_names": [
+                        {
+                            "name": "Bird",
+                            "language": { "name": "en" }
+                        },
+                        {
+                            "name": "Vogel",
+                            "language": { "name": "de" }
+                        }
+                    ]
+                },
+                {
+                    "key": "normal",
+                    "display_names": [
+                        {
+                            "name": "Normal",
+                            "language": { "name": "en" }
+                        }
+                    ]
+                }
+            ],
+
+            "height": 10,
+
+            "weight": 100,
+
+            "species": {
+                "dex_number": 0,
+                "generation": 1
+            }
+        },
+
+        {
+            "name": "blue-eyes",
+
+            "display_names": [
+                {
+                    "name": "Blue Eyes White Dragon",
+                    "language": { "name": "en" }
+                },
+                {
+                    "name": "Blauäugiger Weißer Drache",
+                    "language": { "name": "de" }
+                }
+            ],
+
+            "sprites": "/custom/images/blue-eyes.png",
+
+            "types": [
+                {
+                    "key": "dragon",
+                    "display_names": [
+                        {
+                            "name": "Dragon",
+                            "language": { "name": "en" }
+                        },
+                        {
+                            "name": "Drache",
+                            "language": { "name": "de" }
+                        }
+                    ]
+                }
+            ],
+
+            "entries": [
+                {
+                    "name": "This legendary dragon is a powerful engine of destruction. Virtually invincible, very few have faced this awesome creature and lived to tell the tale.",
+                    "language": { "name": "en" }
+                },
+                {
+                    "name": "Dieser legendäre Drache ist eine mächtige Zerstörungsmaschine. Er ist buchstäblich unbesiegbar, nur wenige haben diese Furcht einflößende Kreatur gesehen und lange genug gelebt, um davon zu berichten.",
+                    "language": { "name": "de" }
+                }
+            ],
+
+            "custom": [
+                {
+                    "key": "atk",
+                    "title": "ATK: ",
+                    "txt_size": "medium",
+                    "display_text": "3000",
+                    "show_on_reveal": true,
+                    "order": 6
+                },
+                {
+                    "key": "def",
+                    "title": "DEF: ",
+                    "order": 5,
+                    "txt_size": "medium",
+                    "display_text": "2500",
+                    "show_on_reveal": true
+                },
+                {
+                    "key": "lvl",
+                    "title": "Level: ",
+                    "txt_size": "medium",
+                    "display_text": "8",
+                    "show_on_reveal": true,
+                    "order": 4
+                }
+            ]
+
+        },
+
+        {
+            "name": "odd-eyes",
+
+            "display_names": [
+                {
+                    "name": "Odd-Eyes Pendulum Dragon",
+                    "language": { "name": "en" }
+                }
+            ],
+
+            "sprites": "/custom/images/odd-eyes.png",
+
+            "types": [
+                {
+                    "key": "dragon",
+                    "display_names": [
+                        {
+                            "name": "Dragon",
+                            "language": { "name": "en" }
+                        },
+                        {
+                            "name": "Drache",
+                            "language": { "name": "de" }
+                        }
+                    ]
+                },
+                {
+                    "key": "pendulum",
+                    "display_names": [
+                        {
+                            "name": "Pendulum",
+                            "language": { "name": "en" }
+                        }
+                    ]
+                }
+            ],
+
+            "custom": [
+                {
+                    "key": "atk",
+                    "title": "ATK: ",
+                    "txt_size": "medium",
+                    "display_text": "2500",
+                    "show_on_reveal": true,
+                    "order": 6
+                },
+                {
+                    "key": "def",
+                    "title": "DEF: ",
+                    "order": 5,
+                    "txt_size": "medium",
+                    "display_text": "2000",
+                    "show_on_reveal": true
+                },
+                {
+                    "key": "lvl",
+                    "title": "Level: ",
+                    "txt_size": "medium",
+                    "display_text": "7",
+                    "show_on_reveal": true,
+                    "order": 4
+                }
+            ]
+        }
+    ]
+}

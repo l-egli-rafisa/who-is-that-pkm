@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1920"
+   height="1080"
+   viewBox="0 0 508 285.75"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="bg.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.32738847"
+     inkscape:cx="971.32316"
+     inkscape:cy="847.6169"
+     inkscape:window-width="1680"
+     inkscape:window-height="979"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ff5d00;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+      <stop
+         style="stop-color:#ff0003;stop-opacity:1;"
+         offset="1"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient2"
+       x1="0"
+       y1="285.75"
+       x2="506.85458"
+       y2="1.145407"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.0045299,0,0,1.0080817,-1.1505956,-1.1546637)" />
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter2"
+       x="-0.14843028"
+       y="-0.22559065"
+       width="1.2968606"
+       height="1.4511813">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="9.4191446"
+         id="feGaussianBlur2" />
+    </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter3"
+       x="-0.059829412"
+       y="-0.089016367"
+       width="1.1196588"
+       height="1.1780327">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="7.6455103"
+         id="feGaussianBlur3" />
+    </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter4"
+       x="-0.093987442"
+       y="-0.1428461"
+       width="1.1879749"
+       height="1.2856922">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="5.7056829"
+         id="feGaussianBlur4" />
+    </filter>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:url(#linearGradient2);fill-opacity:1;stroke:none;stroke-width:2.30525;stroke-linecap:square;stroke-miterlimit:99;paint-order:fill markers stroke"
+       id="rect1"
+       width="508"
+       height="285.75"
+       x="-2.8421709e-14"
+       y="-5.2402527e-14" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:2.44343;stroke-linecap:square;stroke-miterlimit:99;stroke-opacity:1;paint-order:fill markers stroke;filter:url(#filter2)"
+       d="M 159.5249,178.04128 323.22519,285.75"
+       id="path2"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:2.44343;stroke-linecap:square;stroke-miterlimit:99;stroke-opacity:1;paint-order:fill markers stroke;filter:url(#filter4)"
+       d="M 343.15428,63.282096 506.85457,170.99082"
+       id="path3"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:2.44343;stroke-linecap:square;stroke-miterlimit:99;stroke-opacity:1;paint-order:fill markers stroke;filter:url(#filter3)"
+       d="M 128.18285,59.424613 463.21375,284.60457"
+       id="path4"
+       sodipodi:nodetypes="cc" />
+  </g>
+</svg>
